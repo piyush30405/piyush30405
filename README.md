@@ -1,15 +1,14 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=piyush30405.piyush30405" />
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Hey+👋;+I'm+Piyush+P!;+Frontend+Developer+⚡;+Data+Analytics+Learner+📊;+Building+Real+World+Projects+🚀" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Hey+👋;+I'm+Piyush+P!;+Frontend+Developer+⚡;+Building+Real+World+Projects+🚀" />
 </h1>
 
 <h3 align="center">Frontend Developer • Full-Stack Builder • Data Analytics Explorer from India 🇮🇳</h3>
 <br/>
 
 <div align="center">
- 🔭 Currently building **IoT Nexus + Full-stack web applications**  
- 🌱 Learning **Data Analytics (Excel, SQL, Python) + Advanced React**  
+ 🔭 Currently building **IoT Nexus + Full-stack web applications**    
  💬 Ask me about **Frontend, React, Node.js, Git, Projects**  
  ⚡ Fun fact: **Half my bugs get fixed after I complain about them 😤**
 </div>

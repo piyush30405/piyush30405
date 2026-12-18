@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Hey+👋;+I'm+Piyush+P!;+Frontend+Developer+⚡;+Building+Real+World+Projects+🚀" />
 </h1>
 
-<h3 align="center">Frontend Developer • Full-Stack Builder • Data Analytics Explorer from India 🇮🇳</h3>
+<h3 align="center">Frontend Developer • Full-Stack Builder • </h3>
 <br/>
 
 <div align="center">
